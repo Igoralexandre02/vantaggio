@@ -1,2 +1,16 @@
-@import "./vendor/css/app-dark.css";
 @import "./vendor/app.css";
+@import "./vendor/css/app-dark.css";
+@import "./vendor/css/application-chat.css";
+@import "./vendor/css/application-email.css";
+@import "./vendor/css/auth.css";
+@import "./vendor/css/auth-forgot-password.css";
+@import "./vendor/css/error-403.css";
+@import "./vendor/css/error.css";
+@import "./vendor/css/form-editor-summernote.css";
+@import "./vendor/css/iconly.css";
+@import "./vendor/css/layout-rtl-backup.css";
+@import "./vendor/css/table-datatable.css";
+@import "./vendor/css/table-datatable-jquery.css";
+@import "./vendor/css/ui-icons-dripicons.css";
+@import "./vendor/css/ui-widgets-chatbox.css";
+@import "./vendor/css/ui-widgets-todolist.css";

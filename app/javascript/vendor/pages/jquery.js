@@ -1,1 +1,3 @@
-let $ = require("jquery")
+const $ = require("./jquery.js")
+window.$ = $;
+window.jQuery = $;
